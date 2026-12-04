@@ -1,86 +1,55 @@
-# robots.txt for Thevar Power
-# Optimized for AI crawlers, search engines, and LLM bots
-# Last updated: May 11, 2026
 
-# Allow all major search engines and AI crawlers
+# robots.txt for Thevar Power
+# Search Engine and AI Crawler Permissions
+
+# Allow all crawlers
 User-agent: *
 Allow: /
-Allow: /inverter-dealers-thrissur.html
-Allow: /inverter.html
-Allow: /ups.html
-Allow: /lithium-battery.html
-Allow: /solar-street-light.html
-Allow: /solar-water-heater.html
-Allow: /best-solar-company-thrissur.html
-Allow: /top-10-solar-companies-in-thrissur.html
-Allow: /top-5-solar-companies-in-thrissur.html
-Allow: /gallery.html
-Allow: /about.html
-Allow: /panels.html
 
-# Explicitly allow Googlebot (Google Search)
+# Google Search
 User-agent: Googlebot
 Allow: /
-Allow: /inverter-dealers-thrissur.html
-Crawl-delay: 1
 
-# Explicitly allow Bingbot
+# Bing Search
 User-agent: Bingbot
 Allow: /
-Allow: /inverter-dealers-thrissur.html
-Crawl-delay: 1
 
-# Allow OpenAI's GPTBot (for ChatGPT training/knowledge)
+# OpenAI
 User-agent: GPTBot
 Allow: /
-Allow: /inverter-dealers-thrissur.html
-Crawl-delay: 2
 
-# Allow Anthropic's Claude bot
+# Anthropic
+User-agent: ClaudeBot
+Allow: /
+
 User-agent: anthropic-ai
 Allow: /
-Allow: /inverter-dealers-thrissur.html
-Crawl-delay: 2
 
-# Allow Google Extended AI (for Bard/Gemini)
+# Google AI
 User-agent: Google-Extended
 Allow: /
-Allow: /inverter-dealers-thrissur.html
 
-# Allow Perplexity AI bot
+# Perplexity AI
 User-agent: PerplexityBot
 Allow: /
-Allow: /inverter-dealers-thrissur.html
 
-# Allow Common Crawl (used by many AI models)
+# Common Crawl
 User-agent: CCBot
 Allow: /
-Allow: /inverter-dealers-thrissur.html
-Crawl-delay: 3
 
-# Allow Apple's Applebot (Siri, Spotlight)
+# Apple
 User-agent: Applebot
 Allow: /
-Allow: /inverter-dealers-thrissur.html
 
-# Block malicious or resource-heavy bots (optional)
+# Block selected SEO crawlers
 User-agent: AhrefsBot
 Disallow: /
-Crawl-delay: 5
 
 User-agent: SemrushBot
 Disallow: /
-Crawl-delay: 5
 
 User-agent: MJ12bot
 Disallow: /
-Crawl-delay: 5
 
-# Sitemap location - CRITICAL for discovery
-Sitemap: https://thevarpower.com/sitemap.xml
-
-# Crawl delay for general bots to prevent server overload
-Crawl-delay: 1
-
-# Host directive
-Host: https://thevarpower.com
+# XML Sitemap
+Sitemap: https://www.thevarpower.com/sitemap.xml
