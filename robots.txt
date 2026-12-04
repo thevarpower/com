@@ -1,6 +1,6 @@
 
 # robots.txt for Thevar Power
-# Search Engine and AI Crawler Permissions
+# Search Engine and AI Crawler Configuration
 
 # Allow all crawlers
 User-agent: *
@@ -14,15 +14,15 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-# OpenAI
+# OpenAI GPTBot
 User-agent: GPTBot
 Allow: /
 
-# Anthropic
-User-agent: ClaudeBot
+# Anthropic Claude
+User-agent: anthropic-ai
 Allow: /
 
-User-agent: anthropic-ai
+User-agent: ClaudeBot
 Allow: /
 
 # Google AI
@@ -37,7 +37,7 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-# Apple
+# Applebot
 User-agent: Applebot
 Allow: /
 
